@@ -1,0 +1,17 @@
+{
+  "name": "bolkhata",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/api",
+    "packages/shared",
+    "services/workers"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=@bolkhata/api",
+    "dev:workers": "npm run dev --workspace=@bolkhata/workers",
+    "build:shared": "npm run build --workspace=@bolkhata/shared",
+    "build": "npm run build:shared && npm run build --workspace=@bolkhata/api"
+  }
+}
